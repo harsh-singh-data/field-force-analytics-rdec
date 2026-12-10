@@ -1,4 +1,4 @@
-# Field Force Analytics Rdec
+# R-DEC field-force analytics
 
 R-DEC field force: GPS travel pay, geofenced beats, route optimisation and claim audits for 200+ reps
 
