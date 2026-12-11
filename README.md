@@ -24,7 +24,7 @@ flowchart LR
 <!--AUTO-->
 ## Results
 - Priced travel pay for **204 field reps (₹11.9 L/month)** from **GPS check-ins**, holding **21% of suspect days** for review, by building an R-DEC expense calculator
-- Checked **182 reps' travel claims every morning (D+1)** by automating the **Bizom check-in pull and rules engine** on the VM
+- Checked **182 reps' travel claims every morning (D+1)** by automating the **Bizom check-in pull and rules engine** on the VM; ran the **22-R-DEC sign-in / sign-off pilot** audit (66 rep-days in week 1: 5 missed sign-offs, 9 sign-ins >10 km from HQ, TA/DA per day from beat type)
 - Matched **OR-Tools within 1% on 308 of 311 days** by writing a **2-opt + Or-opt route solver** that prices all-India R-DEC beats in **36 s**
 - Flagged **2,108 off-site calls on 286 of 450 rep-days** (20 top claimers) by mapping each call's phone GPS against the shop pin, with a **300 m rule** and **81 Google walking-distance checks** that caught **38 extra** calls a straight line missed
 - Showed a flagged rep at **93% phone-only calls (20 of 21 days held)** vs a model rep at **99% GPS-verified** in a map-based movement review
